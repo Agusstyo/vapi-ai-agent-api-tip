@@ -1,0 +1,1 @@
+Before your agent calls a paid API in a loop, set a hard per-task spending cap and log every call's cost, so one runaway retry cycle cannot drain your balance. Start with the smallest, cheapest model or endpoint that can do the job, and only move up when the results are not good enough. This keeps experiments cheap while you learn what your agent actually needs.
